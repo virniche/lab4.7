@@ -54,5 +54,17 @@ document.addEventListener("DOMContentLoaded", () => {
     window.location.assign("https://youtu.be/qKAZEaOl-us"); 
     }); 
 
+    const projectFilter = document.getElementById("project-filter");
+    const projectCategories = document.querySelectorAll(".project-category");
+
+    if (projectFilter && projectCategories.length > 0) {
+        projectFilter.addEventListener("change", (event) => {
+            const selected = event.target.value;
+            projectCategories.forEach((category) => {
+                const matches = selected === "all" || category.dataset.category === selected;
+                category.style.display = matches ? "" : "none";
+            });
+        });
+}
  
 })

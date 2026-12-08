@@ -35,6 +35,18 @@
         </section>
 
         <section id="projects">
+            <section id="projects">
+            <h2>Projects</h2>
+
+            <div class="project-toolbar">
+                <label for="project-filter">Browse by category:</label>
+                <select id="project-filter" aria-label="Filter or jump to project category">
+                    <option value="all">All Projects</option>
+                    <option value="film">Film Projects</option>
+                    <option value="media">Media and Design Projects</option>
+                    <option value="screenplay">Screenplay Samples</option>
+                </select>
+            </div>
             <h3 class="category-heading">Film Projects</h3>
             <div class="project-grid">
                 <article class="film-project">
@@ -83,10 +95,22 @@
             <div class="project-grid">
                 <article class="script-project">
                     <h4>Maybe We SHould Be Strangers - Screenplay Act 1</h4>
-                    <p class="project-meta"><strong>Genre:</strong> Drama &bull; <strong>Pages:</strong> [35 pp.] &bull; <strong>Year:</strong> 2026</p>
+                    <p class="project-meta"><strong>Genre:</strong> Drama &bull; <strong>Pages:</strong> 35 pp. &bull; <strong>Year:</strong> 2026</p>
                     <p><strong>Logline:</strong> A movie producer gets involved witha musicican, but unkowningly he brings her past love back into her life. She contemplates her past, present, and future and ultimately has to decide if she could get what she used to lways dream of or if she needs to move on and let that part of herself go. How does love overcome years apart, is this the universe telling them that they truly are meant to be? </p>
                     <source src="MaybeWeShouldBeStrangers.pdf" type="pdf">
+                    <div class="pdf-actions">
+                            <a class="pdf-link" href="MaybeWeShouldBeStrangers.pdf" target="_blank" rel="noopener noreferrer">Open / Download PDF (Act 1)</a>
+                        </div>
+
+                        <iframe
+                            class="script-preview"
+                            src="MaybeWeShouldBeStrangers.pdf"
+                            title="Maybe We Should Be Strangers - Screenplay Act 1 PDF"
+                            loading="lazy">
+                        </iframe> 
+                        /* Asked Gemini to help me upload my pdf in this section.*/
                 </article>
+                
             </div>
         </section>
         </section>
