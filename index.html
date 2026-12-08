@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Elysium Virnich 'CSS Style' page for Lab 5.3 Week 5.">
+    <meta name="description" content="Elysium Virnich Final">
     <link rel="stylesheet" href="style.css">
     <title>Elysium Virnich - Portfolio </title>
 
@@ -17,7 +17,7 @@
     <header>
 
         <section id="header">
-            <h1><a href="#" aria-label="Elysium Virnich Home"> <img src="images/ELV.png" alt="Elysium Virnich" width="100" height="100" fetchpriority="high"></a> <strong> About Elysium Virnich</strong></h1>
+            <h1><a href="#" aria-label="Elysium Virnich Home"> <img src="" alt="Elysium Virnich" width="100" height="100" fetchpriority="high"></a> <strong> About Elysium Virnich</strong></h1>
         </section>
         <nav id="menu" class="wayfinder">
             <ul>
@@ -33,30 +33,62 @@
             <h2>About</h2>
             <p>I am an Information Science <em> Honors</em> Senior at MSU. I work primarly through the <a href="https://mi.msu.edu"> MSU Department of Media and Information</a>. I also minor in Film Studies and aspire to work in the production or post production aspects of the film industry. A dream role of mine would connect these two majors together as an <strong> Entertainment Reserach Analyst </strong>, which is the study of how humans and users of streaming platforms and production companies can effect the rend and profit based on what is being produced. My main goal is to work on a film set, to be apart of the creation of films that inspire others and allow audiences to escape into the world of the charcters.</p>
         </section>
+
         <section id="projects">
-            <h2> Projects </h2>
-            <article> 
-                    
-            </article>
-            <article> 
-                <h3> Documentary Recreation - Final Project</h3>
-                <p> This is a film project I completed that was a spin off of the documentary "Nanook of the North." </a>  </p>
-                  <p class="project-meta"><strong>Role:</strong> Director, Editor, Writer, Producer &bull; <strong>Runtime:</strong> 3:36 &bull; <strong>Year:</strong> 2025</p>
-                <video width="640" height="360" controls>
-                    <source src="videos/FLM%20211%20Final%20Project.mp4" type="video/mp4">
-                    <track src="captions.vtt" kind="subtitles" srclang="en" label="English">
-                </video>
-                <button class="youtube-link" id="youtube-button" type="button">Watch the project on YouTube</button>
-            </article>
-            <article class="film-project">
-                <h3>Pizza Delivery - Comedy Sketch</h3>
-                    <p class="project-meta"><strong>Role:</strong> Actor + Camera OP + Producer &bull; <strong>Runtime:</strong> 1:02 &bull; <strong>Year:</strong> 2026</p>
-                    <p><strong> Synopsis:</strong> DS 241 Group Project. Main goal was to have fun and include comedic aspects.</p>
-                <video width="640" height="360" controls preload="metadata">
-                    <source src="videos/GroupName_PizzaDelivery_Sketch (2).mp4" type="video/mp4">
-                    <track src="captions-short-1.vtt" kind="subtitles" srclang="en" label="English">
-                </video>
-            </article>
+            <h3 class="category-heading">Film Projects</h3>
+            <div class="project-grid">
+                <article class="film-project">
+                    <h3> Documentary Recreation - Final Project</h3>
+                    <p> FLM 211 Documentary Recreataion. I completed a spin off documentary of "Nanook of the North" during my Thanksgiving in the Midwest.</a>  </p>
+                    <p class="project-meta"><strong>Role:</strong> Director, Editor, Writer, Producer &bull; <strong>Runtime:</strong> 3:36 &bull; <strong>Year:</strong> 2025</p>
+                    <video width="640" height="360" controls>
+                        <source src="videos/FLM%20211%20Final%20Project.mp4" type="video/mp4">
+                        <track src="captions.vtt" kind="subtitles" srclang="en" label="English">
+                    </video>
+                    <button class="youtube-link" id="youtube-button" type="button">Watch the project on YouTube</button>
+                </article>
+                <article class="film-project">
+                    <h3>Pizza Delivery - Comedy Sketch</h3>
+                     <p class="project-meta"><strong>Role:</strong> Actor + Camera OP + Producer &bull; <strong>Runtime:</strong> 1:02 &bull; <strong>Year:</strong> 2026</p>
+                        <p><strong> Synopsis:</strong> DS 241 Group Project. Main goal was to have fun and include comedic aspects.</p>
+                    <video width="640" height="360" controls preload="metadata">
+                        <source src="videos/GroupName_PizzaDelivery_Sketch (2).mp4" type="video/mp4">
+                        <track src="captions-short-1.vtt" kind="subtitles" srclang="en" label="English">
+                    </video>
+                </article>
+                <article class="film-project">
+                    <h3> Diminished by Love - Trailer </h3>
+                        <p class="project-meta"><strong>Role:</strong> Director, Editor, Producer, Camera OP &bull; <strong>Runtime:</strong> 0:30 &bull; <strong>Year:</strong> 2026</p>
+                        <p><strong> Synopsis:</strong> DS 241 Individual Trailer. A girl handles her emotions in a not-so-good way when she sees her lover with another woman through the window. </p>
+                    <video width="640" height="360" controls preload="metadata">
+                        <source src="videos/Virnich_Elysium_DiminishedByLove_Trailer.mp4" type="video/mp4">
+                        <track src="captions-short-1.vtt" kind="subtitles" srclang="en" label="English">
+                    </video>
+                </article>
+                <article class="film-project">
+                    <h3> Over The Top - Practicum </h3>
+                        <p class="project-meta"><strong>Role:</strong> Actor, Editor, Producer &bull; <strong>Runtime:</strong> 0:34 &bull; <strong>Year:</strong> 2026</p>
+                        <p><strong> Synopsis:</strong> DS 241 In Class Practicum. A fast paced graded film experience. Follows an eccentric photographer and a willing model. Inspired by Blue Steele. </p>
+                    <video width="640" height="360" controls preload="metadata">
+                        <source src="videos/Virnich_Elysium_Practicum.mp4" type="video/mp4">
+                        <track src="captions-short-1.vtt" kind="subtitles" srclang="en" label="English">
+                    </video>
+                </article>
+            </div>
+
+        <h3 class="category-heading">Media and Design Projects</h3>
+            <div class="project-grid"> </div>
+        
+        <h3 class="category-heading">Screenplay Samples</h3>
+            <div class="project-grid">
+                <article class="script-project">
+                    <h4>Maybe We SHould Be Strangers - Screenplay Act 1</h4>
+                    <p class="project-meta"><strong>Genre:</strong> Drama &bull; <strong>Pages:</strong> [35 pp.] &bull; <strong>Year:</strong> 2026</p>
+                    <p><strong>Logline:</strong> A movie producer gets involved witha musicican, but unkowningly he brings her past love back into her life. She contemplates her past, present, and future and ultimately has to decide if she could get what she used to lways dream of or if she needs to move on and let that part of herself go. How does love overcome years apart, is this the universe telling them that they truly are meant to be? </p>
+                    <source src="MaybeWeShouldBeStrangers.pdf" type="pdf">
+                </article>
+            </div>
+        </section>
         </section>
         <section id="contact">
             <h2> Contact Info </h2>

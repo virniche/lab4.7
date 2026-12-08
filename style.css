@@ -131,6 +131,20 @@ nav ul li a:hover {
     transition: background-color;
 }
 
+#projects {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--standard-gap);
+}
+
+#projects article video {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 10px;
+    background: #090909;
+}
+
 
 #projects article {
     background: black;
@@ -148,13 +162,32 @@ nav ul li a:hover {
 }
 
 #projects {
-    display: grid;
+    display: block;
     grid-template-columns: repeat(2, 1fr);
     gap: var(--standard-gap);
 }
 
-#projects h2{
-    grid-column: span 2 / span 2;
+.category-heading {
+    margin: 2.5rem 0 1.25rem;
+    font-size: 1.4rem;
+    color: var(--gold-accent);
+    text-align: center;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--standard-gap);
+}
+
+#projects article h4 {
+    color: var(--gold-accent);
+    text-shadow: none;
+    margin-bottom: 0.4rem;
+}
+
+#projects h2 {
+    grid-column: 1 / -1;
 }
 
 #projects article h3 {
@@ -268,6 +301,14 @@ footer {
     } 
     /*used chatbot here to add larger devices than what I originally had*/
 }
+
+@media (min-width: 900px) {
+    #projects {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem;
+    }
+}
+
 
 body.light-mode {
     --primary-bg: #fdf6f7;
