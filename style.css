@@ -171,7 +171,7 @@ nav ul li a:hover {
 .category-heading {
     margin: 2.5rem 0 1.25rem;
     font-size: 1.4rem;
-    color: var(--gold-accent);
+    color: var(--accent);
     text-align: center;
 }
 
@@ -182,7 +182,7 @@ nav ul li a:hover {
 }
 
 #projects article h4 {
-    color: var(--gold-accent);
+    color: var(--accent);
     text-shadow: none;
     margin-bottom: 0.4rem;
 }
@@ -207,7 +207,57 @@ nav ul li a:hover {
 
 .project-toolbar label {
     font-weight: 600;
-    color: var(--gold-accent);
+    color: var(--accent);
+}
+
+
+.youtube-link { 
+    display: block; 
+    margin: 0.5rem auto; 
+    padding: 0.6rem 1rem; 
+    border: 2px solid var(--accent); 
+    border-radius: 20px; 
+    background: var(--accent-primary); 
+    color: var(--primary-text); 
+    font-weight: 600; 
+    cursor: pointer; 
+} 
+
+ 
+.youtube-link:hover, 
+.youtube-link:focus-visible { 
+    background: var(--accent); 
+    color: #e3dddd; 
+} 
+
+.pdf-actions {
+    text-align: center;
+    margin: 0.75rem 0 1rem;
+}
+
+.pdf-link {
+    display: inline-block;
+    padding: 0.55rem 1.1rem;
+    border-radius: 20px;
+    border: 2px solid var(--accent);
+    background: var(--accent-primary);
+    color: var(--primary-text);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.pdf-link:hover,
+.pdf-link:focus-visible {
+    background: var(--accent);
+    color: #b3abab;
+}
+
+.script-preview {
+    width: 100%;
+    height: 480px;
+    border: 2px solid var(--accent);
+    border-radius: 10px;
+    background: #1a1a1a;
 }
 
 img, video {
@@ -376,55 +426,3 @@ body.light-mode #contact {
     transform: scale(1.05); 
     background: var(--accent); 
     color: #000000; } 
-
- 
-
-.youtube-link { 
-    display: block; 
-    margin: 0.5rem auto; 
-    padding: 0.6rem 1rem; 
-    border: 2px solid var(--accent); 
-    border-radius: 20px; 
-    background: var(--accent-primary); 
-    color: var(--primary-text); 
-    font: inherit; 
-    font-weight: 600; 
-    cursor: pointer; 
-} 
-
- 
-.youtube-link:hover, 
-.youtube-link:focus-visible { 
-    background: var(--accent); 
-    color: #e3dddd; 
-} 
-
-.pdf-actions {
-    text-align: center;
-    margin: 0.75rem 0 1rem;
-}
-
-.pdf-link {
-    display: inline-block;
-    padding: 0.55rem 1.1rem;
-    border-radius: 20px;
-    border: 2px solid var(--gold-accent);
-    background: var(--accent-primary);
-    color: var(--primary-text);
-    text-decoration: none;
-    font-weight: 600;
-}
-
-.pdf-link:hover,
-.pdf-link:focus-visible {
-    background: var(--gold-accent);
-    color: #b3abab;
-}
-
-.script-preview {
-    width: 100%;
-    height: 480px;
-    border: 2px solid var(--gold-accent);
-    border-radius: 10px;
-    background: #1a1a1a;
-}
