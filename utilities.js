@@ -50,9 +50,23 @@ document.addEventListener("DOMContentLoaded", () => {
 /* Asked Gemini to help me Scroll Reveal not only from the bootm to make the page more interactive.*/ 
 
     const youtubeButton = document.getElementById("youtube-button"); 
-    youtubeButton.addEventListener("click", () => { 
-    window.location.assign("https://youtu.be/qKAZEaOl-us"); 
-    }); 
+    if (youtubeButton) {
+        youtubeButton.addEventListener("click", () => {
+            window.location.assign("https://youtu.be/qKAZEaOl-us");
+        });
+    }
 
+    const projectFilter = document.getElementById("project-filter");
+    const projectCategories = document.querySelectorAll(".project-category");
+
+    if (projectFilter && projectCategories.length > 0) {
+        projectFilter.addEventListener("change", (event) => {
+            const selected = event.target.value;
+            projectCategories.forEach((category) => {
+                const matches = selected === "all" || category.dataset.category === selected;
+                category.style.display = matches ? "" : "none";
+            });
+        });
+}
  
 })

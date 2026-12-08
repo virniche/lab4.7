@@ -6,11 +6,12 @@
     --accent-primary: #832232;
     --primary-text: #ffffff; 
     --accent: #bb0832;
+    --gold-accent: #d4af37;
     --standard-gap: 40px;
 }
 
 body {
-    font-family: "Emilys Candy" system-ui;
+    font-family: "Emilys Candy", system-ui, sans-serif;
     font-display: swap;
     background: var(--primary-bg);
     color: var(--primary-text);
@@ -24,7 +25,7 @@ h1 {
     color: var(--accent);
     text-transform: uppercase;
     letter-spacing: 1px;
-    margin-top: 2;
+    margin-top: 2rem;
     text-shadow: 2px 3px 4px rgba(162, 22, 157, 0.8);
     margin: 0 auto;
     width: 90%;
@@ -39,7 +40,7 @@ h1 {
     color: var(--accent);
     text-transform: uppercase;
     letter-spacing: 1px;
-    margin-top: 2;
+    margin-top: 2rem;
  }
 
  h3, h4{
@@ -50,7 +51,7 @@ h1 {
     color: var(--accent-primary);
     text-transform: uppercase;
     letter-spacing: 1px;
-    margin-top: 2;
+    margin-top: 2rem;
     text-shadow: 2px 3px 4px rgba(43, 27, 79, 0.8);
  }
 
@@ -195,6 +196,20 @@ nav ul li a:hover {
     text-shadow: none;
 }
 
+.project-toolbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin: 1rem auto 2rem;
+}
+
+.project-toolbar label {
+    font-weight: 600;
+    color: var(--gold-accent);
+}
+
 img, video {
     display: block;      
     margin-left: auto;
@@ -246,7 +261,7 @@ footer {
 
 @media (min-width: 600px){
     nav {
-        width: 0 auto;
+        width: 30%;
     }
 
     #about p {
@@ -260,7 +275,7 @@ footer {
 
 @media (min-width: 600px){
     nav ul {
-        width: 0 auto;
+        width: auto;
         flex-direction: row;
         justify-content: center; /*used Google Gemini to help set nav elements to center*/
         flex-wrap: wrap;
@@ -381,5 +396,35 @@ body.light-mode #contact {
 .youtube-link:hover, 
 .youtube-link:focus-visible { 
     background: var(--accent); 
-    color: #000000; 
+    color: #e3dddd; 
 } 
+
+.pdf-actions {
+    text-align: center;
+    margin: 0.75rem 0 1rem;
+}
+
+.pdf-link {
+    display: inline-block;
+    padding: 0.55rem 1.1rem;
+    border-radius: 20px;
+    border: 2px solid var(--gold-accent);
+    background: var(--accent-primary);
+    color: var(--primary-text);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.pdf-link:hover,
+.pdf-link:focus-visible {
+    background: var(--gold-accent);
+    color: #b3abab;
+}
+
+.script-preview {
+    width: 100%;
+    height: 480px;
+    border: 2px solid var(--gold-accent);
+    border-radius: 10px;
+    background: #1a1a1a;
+}
