@@ -17,7 +17,7 @@ body {
     color: var(--primary-text);
 }
 
-h1 {
+h1, .site-brand { /*Gemini helped me use this to fix W3C validator*/
     font-family: "Emilys Candy", system-ui;
     font-weight: 400;
     font-style: normal;
