@@ -352,11 +352,6 @@ footer {
         margin: 0 auto;
     }
 
-    #projects {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 2.5rem;
-    }
-
     #projects article {
         padding: 1.5rem;
     }
@@ -368,9 +363,9 @@ footer {
 }
 
 @media (min-width: 900px) {
-    #projects {
+    .project-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 2rem;
+        align-items: start;
     }
 }
 
