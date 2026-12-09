@@ -1,9 +1,9 @@
 
 
 :root {
-    --primary-bg: hwb(2 0% 80%);
+    --primary-bg: hwb(0 0% 100%);
     --card-bg: hsl(0, 0%, 100%);  
-    --accent-primary: #832232;
+    --accent-primary: #000000;
     --primary-text: #ffffff; 
     --accent: #bb0832;
     --gold-accent: #d4af37;
@@ -148,7 +148,7 @@ nav ul li a:hover {
 
 
 #projects article {
-    background: black;
+    background: rgb(117, 3, 3);
     margin: 0;
     padding: 5px 5px;
     padding-left: 10px;
@@ -182,7 +182,7 @@ nav ul li a:hover {
 }
 
 #projects article h4 {
-    color: var(--accent);
+    color: var(--primary-bg);
     text-shadow: none;
     margin-bottom: 0.4rem;
 }
@@ -192,8 +192,9 @@ nav ul li a:hover {
 }
 
 #projects article h3 {
-    color: var(--accent);
+    color: var(--primary-bg);
     text-shadow: none;
+    margin-bottom: 0.4rem;
 }
 
 .project-toolbar {
@@ -352,11 +353,6 @@ footer {
         margin: 0 auto;
     }
 
-    #projects {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 2.5rem;
-    }
-
     #projects article {
         padding: 1.5rem;
     }
@@ -368,9 +364,9 @@ footer {
 }
 
 @media (min-width: 900px) {
-    #projects {
+    .project-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 2rem;
+        align-items: start;
     }
 }
 

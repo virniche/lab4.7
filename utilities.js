@@ -62,10 +62,17 @@ document.addEventListener("DOMContentLoaded", () => {
     if (projectFilter && projectCategories.length > 0) {
         projectFilter.addEventListener("change", (event) => {
             const selected = event.target.value;
+            let selectedCategory;
+
             projectCategories.forEach((category) => {
                 const matches = selected === "all" || category.dataset.category === selected;
                 category.style.display = matches ? "" : "none";
+                if (matches && selected !== "all") {
+                    selectedCategory = category;
+                }
             });
+
+            selectedCategory?.scrollIntoView({ behavior: "smooth", block: "start" });
         });
 }
  
